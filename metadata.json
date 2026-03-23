@@ -1,0 +1,7 @@
+{
+  "name": "MedPrice Benchmark Pro",
+  "description": "Zaawansowana platforma analityczna dla szpitali klinicznych do benchmarkingu cen materiałów jednorazowych, optymalizacji kosztów i inteligentnego wsparcia procesów zakupowych.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
